@@ -1,0 +1,80 @@
+<svg width="1242" height="1660" viewBox="0 0 1242 1660" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="129" y1="92" x2="1104" y2="1541" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF6ED"/>
+      <stop offset="0.52" stop-color="#FFE8DD"/>
+      <stop offset="1" stop-color="#FFD8C6"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="877" y1="246" x2="224" y2="1470" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF7A59"/>
+      <stop offset="1" stop-color="#E43D2B"/>
+    </linearGradient>
+    <linearGradient id="card" x1="288" y1="545" x2="1023" y2="1337" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#23211F"/>
+      <stop offset="1" stop-color="#403631"/>
+    </linearGradient>
+    <filter id="shadow" x="141" y="140" width="1001" height="1259" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="24"/>
+      <feGaussianBlur stdDeviation="28"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.558333 0 0 0 0 0.204514 0 0 0 0 0.117357 0 0 0 0.18 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_1"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_1" result="shape"/>
+    </filter>
+    <filter id="soft" x="744" y="128" width="330" height="330" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur stdDeviation="28" result="effect1_foregroundBlur_1_1"/>
+    </filter>
+  </defs>
+
+  <rect width="1242" height="1660" rx="52" fill="url(#bg)"/>
+  <circle cx="932" cy="290" r="109" fill="#FFDCC5"/>
+  <circle cx="932" cy="290" r="70" fill="#FFF5EC" filter="url(#soft)"/>
+  <path d="M1021 180C1082 222 1119 295 1103 366C1084 449 1010 520 923 525C852 529 786 493 742 438" stroke="#F29A76" stroke-width="8" stroke-linecap="round"/>
+  <path d="M190 1265C250 1316 346 1339 425 1314C518 1286 590 1198 600 1108C608 1024 565 942 500 886" stroke="#F2B49B" stroke-width="8" stroke-linecap="round"/>
+
+  <rect x="74" y="78" width="194" height="52" rx="26" fill="#FFFFFF" fill-opacity="0.78"/>
+  <text x="112" y="112" fill="#D84A35" font-size="30" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-weight="700">小红书首图</text>
+
+  <g filter="url(#shadow)">
+    <rect x="197" y="174" width="849" height="1107" rx="42" fill="url(#card)"/>
+  </g>
+
+  <rect x="249" y="231" width="146" height="48" rx="24" fill="#FF875D"/>
+  <text x="284" y="263" fill="#FFF4ED" font-size="28" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-weight="700">开源项目</text>
+
+  <text x="249" y="386" fill="#FFF7F1" font-size="112" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-weight="800" letter-spacing="2">识别诡辩</text>
+  <text x="249" y="505" fill="#FFB58F" font-size="112" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-weight="800" letter-spacing="2">不再吃亏</text>
+
+  <text x="252" y="582" fill="#EAD8CE" font-size="35" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-weight="500">把中文高频诡辩整理成速查卡、案例库和 CLI 检测工具</text>
+
+  <rect x="249" y="645" width="744" height="202" rx="30" fill="#FFF4ED"/>
+  <text x="288" y="709" fill="#C74D36" font-size="30" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-weight="700">高频话术</text>
+  <text x="287" y="771" fill="#2F241F" font-size="42" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-weight="700">“你行你上”</text>
+  <text x="535" y="771" fill="#855949" font-size="40" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-weight="500">不是反驳，是混淆论题</text>
+  <text x="287" y="822" fill="#2F241F" font-size="42" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-weight="700">“领导都说了”</text>
+  <text x="582" y="822" fill="#855949" font-size="40" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-weight="500">不是证据，是滥用权威</text>
+
+  <rect x="249" y="895" width="228" height="82" rx="26" fill="#FFEEE3"/>
+  <rect x="497" y="895" width="228" height="82" rx="26" fill="#FFEEE3"/>
+  <rect x="745" y="895" width="248" height="82" rx="26" fill="#FFEEE3"/>
+  <text x="309" y="948" fill="#BA4C34" font-size="34" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-weight="700">速查卡</text>
+  <text x="557" y="948" fill="#BA4C34" font-size="34" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-weight="700">案例库</text>
+  <text x="790" y="948" fill="#BA4C34" font-size="34" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-weight="700">CLI 检测</text>
+
+  <rect x="249" y="1029" width="744" height="165" rx="30" fill="#2A2421" stroke="#5A4A43" stroke-width="2"/>
+  <circle cx="292" cy="1071" r="9" fill="#FF7B63"/>
+  <circle cx="323" cy="1071" r="9" fill="#FFCE63"/>
+  <circle cx="354" cy="1071" r="9" fill="#7AD97A"/>
+  <text x="287" y="1129" fill="#FFF4EC" font-size="31" font-family="'SF Mono', 'Menlo', 'Monaco', monospace">$ sophistry-detector "你懂什么？"</text>
+  <text x="287" y="1174" fill="#FFB189" font-size="29" font-family="'SF Mono', 'Menlo', 'Monaco', monospace">→ 人身攻击 / 滥用权威 / 以人为据</text>
+
+  <rect x="170" y="1325" width="902" height="218" rx="40" fill="url(#accent)"/>
+  <text x="229" y="1406" fill="#FFF7F1" font-size="38" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-weight="600">适合学生、职场人、辩论爱好者</text>
+  <text x="229" y="1486" fill="#FFF7F1" font-size="58" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-weight="800">GitHub 搜索：sophistry-skills</text>
+
+  <text x="77" y="1588" fill="#A06D59" font-size="28" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-weight="500">建议搭配第 1 篇笔记文案使用，也可把标题替换成单篇案例主题。</text>
+</svg>
